@@ -7,21 +7,29 @@ namespace Dsw2026Ej8
     {
         static void Main(string[] args)
         {
-            // 1. Instanciamos tu clase ProductHelper
-            ProductHelper helper = new ProductHelper();
+                // --- PRUEBA PROBLEMA 1 ---
+                var p1 = new ProductHelper();
+                Console.WriteLine(p1.ObtenerEtiquetaProducto(1, "Prod 1", 100m));
 
-            // 2. Llamamos al método (la 'm' al final del número es obligatoria en C# para los decimales)
-            string etiqueta = helper.ObtenerEtiquetaProducto(101, "Cámara Fotográfica", 120000.50m);
+                // --- PRUEBA PROBLEMA 2 ---
+                var p2 = new Problema2();
+                Console.WriteLine(p2.CrearResumenVenta(2, "Prod 2", 5, 50m));
 
-            // 3. Imprimimos el resultado
-            Console.WriteLine("=== Prueba del Problema 1 ===");
-            Console.WriteLine(etiqueta);
+                // --- PRUEBA PROBLEMA 3 ---
+                var p3 = new Problema3();
+                var prod = new Product { Description = "Original" };
+                Console.WriteLine(p3.CompararCopias(10, prod));
 
-            // 4. Pausamos la consola para que no se cierre de golpe y puedas leer el resultado
-            Console.WriteLine("\nPresioná la tecla Enter para salir...");
-            Console.ReadLine();
+                // --- PRUEBA PROBLEMA 4 ---
+                var p4 = new Problema4();
+                Console.WriteLine($"Promedio: {p4.CalcularPromedio(8, 10, null)}");
+
+                Console.WriteLine("\nPresioná Enter para salir...");
+                Console.ReadLine();
+            }
         }
     }
-}
+
+
  
 

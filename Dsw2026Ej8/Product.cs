@@ -4,7 +4,18 @@ using System.Text;
 
 namespace Dsw2026Ej8
 {
-    internal class Product
+    public class Product
     {
+        public string Description 
+        { get; set; }
+
+        public void ModificarDescripcion(string nuevaDesc)
+        {
+            if (nuevaDesc != null)
+            {
+                Description = nuevaDesc;
+            }
+        }
     }
 }
+  
