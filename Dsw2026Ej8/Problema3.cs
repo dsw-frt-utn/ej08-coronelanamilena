@@ -26,7 +26,7 @@ namespace Dsw2026Ej8
             Product copiaProduct = product;
 
          
-            copiaProduct.ModificarDescripcion("La descripcion de la copia del producto ha sido modificada");
+            copiaProduct.ModificarDescripcion("La descripcion del producto ha sido modificada");
 
             return $"{originalValue}-{copiaValue}-{product.Description}";
         }
